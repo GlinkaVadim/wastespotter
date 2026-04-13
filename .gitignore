@@ -1,13 +1,19 @@
 # Dataset — слишком большой для репозитория (3 ГБ)
 data/
 
-# Все артефакты обучения кроме финальных весов
+# Все артефакты обучения кроме финальных весов и примеров детекции
 runs/
 !runs/
 !runs/detect/
 !runs/detect/wastespotter_ft/
 !runs/detect/wastespotter_ft/weights/
 !runs/detect/wastespotter_ft/weights/best.pt
+!runs/predict_final_test/
+!runs/predict_final_test/**
+!runs/predict_final_0469/
+!runs/predict_final_0469/**
+!runs/predict_final_0662/
+!runs/predict_final_0662/**
 
 # Pretrained веса в корне (скачиваются автоматически ultralytics)
 *.pt
