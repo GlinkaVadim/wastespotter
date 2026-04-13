@@ -1,0 +1,37 @@
+# Dataset — слишком большой для репозитория (3 ГБ)
+data/
+
+# Все артефакты обучения кроме финальных весов
+runs/
+!runs/
+!runs/detect/
+!runs/detect/wastespotter_ft/
+!runs/detect/wastespotter_ft/weights/
+!runs/detect/wastespotter_ft/weights/best.pt
+
+# Pretrained веса в корне (скачиваются автоматически ultralytics)
+*.pt
+!runs/detect/wastespotter_ft/weights/best.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
